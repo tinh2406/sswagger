@@ -1,0 +1,32 @@
+{
+    "name": "s-swagger",
+    "version": "1.0.0",
+    "description": "A modern, dynamic Swagger/OpenAPI UI renderer and test runner.",
+    "main": "src/index.js",
+    "type": "commonjs",
+    "types": "src/index.js",
+    "files": [
+        "src",
+        "!src/**/*.ts",
+        "!src/**/*.map"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "swagger",
+        "openapi",
+        "ui",
+        "testing",
+        "runner"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "esbuild": "^0.27.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    }
+}

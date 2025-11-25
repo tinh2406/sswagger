@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+.env
+.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build artifacts
+dist/
+build/
+out/
+coverage/
+
+# Editor/OS specific
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+# Package archives
+*.tgz
+*.zip
+
+# bun
+bun.lock
+
+# package
+package-lock.json
+
+# demo
+demo/
